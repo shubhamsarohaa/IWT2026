@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo classes</title>
+    <style>
+        /*p::first-letter{
+            color: red;
+            font-size: 35px;
+            font-weight: bold;
+        }*/
+        /*p::first-line{
+            color: blue;
+            font-size: 35px;
+            font-weight: bold;
+        }*/
+        /*p::before{
+            content: "Note: ";
+            color: red; font-weight: bold;
+        }
+         p::after{
+            content: "✅";
+            color:green;
+        }*/
+
+        p::placeholder{
+            color: gray;
+            font-style: italic;
+        }
+        p::selection{
+            background-color: yellow;
+             color: black;
+        }
+    </style>
+</head>
+<body>
+    <!-- <p>Welcome to CSS programming.</p> -->
+    <!-- <p>CSS used to style web pages.<br>
+        It controls colors, fonts, and layout. 
+    </p> -->
+    <!-- <p>Submit your assignment on time.</p>
+    <p>Task completed successfully.</p> -->
+    <input type="text" placeholder="Enter your email">
+    <p>Select this text using your mouse.</p>
+    
+</body>
+</html>
